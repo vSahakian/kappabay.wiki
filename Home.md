@@ -14,7 +14,7 @@ Compute spectra for each record, Rij (for earthquake i, station j), using mtspec
 
 ## 3. Invert Spectra for Event and Site Spectra
 Using a version of Andrews (1986), decompose all record spectra Rij into one spectra per event i, and one spectra per station j.
-See Alexis Klimasewski's code [here](https://github.com/aklimase/Andrews_inversion) and paper (Klimasewski et al., 2019. **LINK HERE to website**) for more.
+See Alexis Klimasewski's code [here](https://github.com/aklimase/site_spectra) and paper (Klimasewski et al., 2019. **LINK HERE to website**) for more.
 
 ## 4. Compute Kappa from Site Spectra
 Using the method of Klimasewski et al. (2019) **LINK HERE to website for paper**, fit A = A0 * e^(-pi f kappa) to each site spectra to obtain Kappa.
