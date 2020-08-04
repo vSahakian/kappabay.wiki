@@ -28,4 +28,4 @@ Check out Lexie's README for a description of her code, [and on github](https://
 2. It looks like instead SNR_10.py and other SNR **.py were being used to download waveforms.
 3. The downloaded waveforms were placed in: 
 internship/data/events/SNR_*/waveforms/. The downloaded event information went into a flatfile, stored in internship/data/events/SNR_*/SNR_*_file.csv
-4. It looks like to run stems #2, #3, and #4 above in the workflow (compute spectra, invert spectra, compute Kappa), Lexie's original code was being modified for each run and re-saved, which can be found in the directory "turtle_kappa".
+4. It looks like to run steps #2, #3, and #4 above in the workflow (compute spectra, invert spectra, compute Kappa), Lexie's original code was being modified for each run and re-saved, which can be found in the directory "turtle_kappa".
