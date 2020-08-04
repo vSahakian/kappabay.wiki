@@ -22,7 +22,7 @@ Using the method of Klimasewski et al. (2019) **LINK HERE to website for paper**
 
 # Scripts
 This is a first pass description of what I think the scripts are doing.
-Check out Lexie's README for a description of her code, and on github **LINK HERE**
+Check out Lexie's README for a description of her code, [and on github](https://github.com/aklimase/site_spectra).
 
 1. I think parallel_data.py should download waveforms, but it looks like perhaps this wasn't being used?
 2. It looks like instead SNR_10.py and other SNR **.py were being used to download waveforms.
